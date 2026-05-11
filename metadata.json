@@ -1,0 +1,6 @@
+{
+  "name": "Volvo P1 Parameter Extractor",
+  "description": "Extract P1 parameters from Volvo version 4 machine PDF reports and save them as a comma-separated .txt file.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
